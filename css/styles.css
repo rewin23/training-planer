@@ -1,0 +1,13 @@
+@import "https://cdn.jsdelivr.net/npm/tailwindcss@4/idx.css";
+
+.scrollbar-none::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+button, input[type="checkbox"] {
+    touch-action: manipulation;
+}

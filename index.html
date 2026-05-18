@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Maestro - Erwin</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased min-h-screen pb-12">
+    <header class="bg-slate-950 border-b border-slate-800 p-4 sticky top-0 z-50 shadow-md">
+        <div class="max-w-md mx-auto flex justify-between items-center">
+            <h1 class="text-xl font-bold tracking-tight text-emerald-400 flex items-center gap-2">
+                <i data-lucide="mountain"></i> Plan Trail 14K
+            </h1>
+            <span id="current-date" class="text-xs text-slate-400 font-mono bg-slate-900 px-2 py-1 rounded border border-slate-800"></span>
+        </div>
+    </header>
+    <main class="max-w-md mx-auto p-4 space-y-6">
+        <div class="flex gap-1 overflow-x-auto py-2 scrollbar-none snap-x">
+            <button onclick="setDay(1)" id="btn-1" class="snap-center flex-1 min-w-[65px] py-2 text-center rounded-lg text-sm font-semibold border transition-all bg-slate-950 border-slate-800 text-slate-400">Lun</button>
+            <button onclick="setDay(2)" id="btn-2" class="snap-center flex-1 min-w-[65px] py-2 text-center rounded-lg text-sm font-semibold border transition-all bg-slate-950 border-slate-800 text-slate-400">Mar</button>
+            <button onclick="setDay(3)" id="btn-3" class="snap-center flex-1 min-w-[65px] py-2 text-center rounded-lg text-sm font-semibold border transition-all bg-slate-950 border-slate-800 text-slate-400">Mié</button>
+            <button onclick="setDay(4)" id="btn-4" class="snap-center flex-1 min-w-[65px] py-2 text-center rounded-lg text-sm font-semibold border transition-all bg-slate-950 border-slate-800 text-slate-400">Jue</button>
+            <button onclick="setDay(5)" id="btn-5" class="snap-center flex-1 min-w-[65px] py-2 text-center rounded-lg text-sm font-semibold border transition-all bg-slate-950 border-slate-800 text-slate-400">Vie</button>
+            <button onclick="setDay(6)" id="btn-6" class="snap-center flex-1 min-w-[65px] py-2 text-center rounded-lg text-sm font-semibold border transition-all bg-slate-950 border-slate-800 text-slate-400">Sáb</button>
+            <button onclick="setDay(0)" id="btn-0" class="snap-center flex-1 min-w-[65px] py-2 text-center rounded-lg text-sm font-semibold border transition-all bg-slate-950 border-slate-800 text-slate-400">Dom</button>
+        </div>
+        <div class="space-y-4">
+            <h2 id="day-title" class="text-2xl font-bold text-white capitalize flex items-center gap-2"></h2>
+            <p id="day-focus" class="text-sm text-emerald-400 font-mono"></p>
+            <hr class="border-slate-800">
+            <div id="section-am" class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-3">
+                <div class="flex items-center gap-2 text-amber-400 font-semibold text-sm tracking-wide uppercase">
+                    <i data-lucide="sun" class="w-4 h-4"></i> Bloque Mañana (07:30 AM)
+                </div>
+                <div id="content-am" class="space-y-2"></div>
+            </div>
+            <div id="section-pm" class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-3">
+                <div class="flex items-center gap-2 text-indigo-400 font-semibold text-sm tracking-wide uppercase">
+                    <i data-lucide="moon" class="w-4 h-4"></i> Bloque Tarde / Noche
+                </div>
+                <div id="content-pm" class="space-y-2"></div>
+            </div>
+        </div>
+        <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-3">
+            <h3 class="text-sm font-semibold tracking-wide uppercase text-slate-400 flex items-center gap-2">
+                <i data-lucide="activity" class="w-4 h-4"></i> Estado Aductor Izquierdo
+            </h3>
+            <div class="grid grid-cols-3 gap-2">
+                <button onclick="setSemaforo('🟢 Verde')" class="p-2 rounded-lg bg-emerald-950/50 border border-emerald-500/30 text-emerald-400 text-xs font-semibold hover:bg-emerald-900 transition-colors">🟢 Estable</button>
+                <button onclick="setSemaforo('🟡 Amarillo')" class="p-2 rounded-lg bg-amber-950/50 border border-amber-500/30 text-amber-400 text-xs font-semibold hover:bg-amber-900 transition-colors">🟡 Cargado</button>
+                <button onclick="setSemaforo('🔴 Rojo')" class="p-2 rounded-lg bg-rose-950/50 border border-rose-500/30 text-rose-400 text-xs font-semibold hover:bg-rose-900 transition-colors">🔴 Molestia</button>
+            </div>
+            <div id="semaforo-status" class="text-center text-xs text-slate-500 font-mono pt-1">Estado actual: No registrado hoy</div>
+        </div>
+    </main>
+    <script src="js/app.js"></script>
+</body>
+</html>

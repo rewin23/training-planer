@@ -1,0 +1,81 @@
+{
+  "1": {
+    "name": "Lunes",
+    "focus": "Activación metabólica y tren superior",
+    "am": [
+      { "name": "Dominadas o Remo en barra", "meta": "10 x 3", "note": "Fuerza de tracción para balsa" },
+      { "name": "Flexiones de brazos", "meta": "10 x 3", "note": "Potencia de empuje para Karate" }
+    ],
+    "pm": [
+      { "name": "Oficina (Higiene Postural)", "meta": "9:00 - 18:00", "note": "Levantarse cada 60 min a estirar psoas" },
+      { "name": "Clase de Karate", "meta": "20:00 - 21:00", "note": "Foco en posiciones bajas y movilidad" }
+    ]
+  },
+  "2": {
+    "name": "Martes",
+    "focus": "Específico: Running y Blindaje Articular",
+    "am": [
+      { "name": "Movilidad Rápida", "meta": "10 min", "note": "Liberar articulaciones antes de programar" }
+    ],
+    "pm": [
+      { "name": "Oficina", "meta": "9:00 - 18:00", "note": "Mantener hidratación constante" },
+      { "name": "Rutina Blindaje Inferior", "meta": "Antes de correr", "note": "Plancha Copenhague (30s) + Almejas (20) + Búlgaras (10x3)" },
+      { "name": "Trail Running (Semana 2)", "meta": "9 Kilómetros", "note": "Ritmo constante cómodo (~06:25/km). Usar calza e hidratar bien" }
+    ]
+  },
+  "3": {
+    "name": "Miércoles",
+    "focus": "Corregir rigidez del aductor izquierdo",
+    "am": [
+      { "name": "Sentadilla Cosaca", "meta": "10 x 3 (total)", "note": "Vital para liberar el aductor izquierdo" },
+      { "name": "Puente de Glúteo", "meta": "15 x 3", "note": "Activar cadena posterior" }
+    ],
+    "pm": [
+      { "name": "Oficina", "meta": "9:00 - 18:00", "note": "Evitar cruzar las piernas al sentarse" },
+      { "name": "Clase de Karate", "meta": "20:00 - 21:00", "note": "Potencia y coordinación" }
+    ]
+  },
+  "4": {
+    "name": "Jueves",
+    "focus": "Compensación de tren superior y descanso de piernas",
+    "am": [
+      { "name": "Descanso de Calistenia", "meta": "AM", "note": "Permite asimilar el volumen previo" }
+    ],
+    "pm": [
+      { "name": "Oficina", "meta": "9:00 - 18:00", "note": "Monitorear fatiga lumbar" },
+      { "name": "Rutina Fuerza Superior", "meta": "Tarde / Casa", "note": "Y-W-T (12x3) + Leñadores (15x3) + Flexiones con Plus (10x3) para balsa" }
+    ]
+  },
+  "5": {
+    "name": "Viernes",
+    "focus": "Quema calórica y preparación de montaña",
+    "am": [
+      { "name": "Burpees", "meta": "10 x 3", "note": "Ritmo fluido para máximo gasto calórico" },
+      { "name": "Plancha con Rotación", "meta": "10 x 3", "note": "Estabilidad de core" }
+    ],
+    "pm": [
+      { "name": "Oficina", "meta": "9:00 - 18:00", "note": "Dejar todo listo para el fin de semana" },
+      { "name": "Clase de Karate", "meta": "20:00 - 21:00", "note": "Técnica, repaso y flexibilidad" }
+    ]
+  },
+  "6": {
+    "name": "Sábado",
+    "focus": "Jornada Extensa de Montaña",
+    "am": [
+      { "name": "Ascenso Volcán Lonquimay / Guiado", "meta": "5 - 12 Horas", "note": "Resistencia base con carga. Mayor gasto calórico semanal" }
+    ],
+    "pm": [
+      { "name": "Descanso Post-Montaña", "meta": "Noche", "note": "Cena rica en carbohidratos complejos y proteína" }
+    ]
+  },
+  "0": {
+    "name": "Domingo",
+    "focus": "Remado regenerativo y descarga",
+    "am": [
+      { "name": "Sesión de Kayak / Balsa", "meta": "15 Kilómetros", "note": "Remado constante para mantener el motor encendido" }
+    ],
+    "pm": [
+      { "name": "Descanso y Elongación", "meta": "Tarde", "note": "Estirar exhaustivamente el psoas y aductor izquierdo" }
+    ]
+  }
+}
