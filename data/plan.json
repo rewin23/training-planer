@@ -13,26 +13,26 @@
   },
   "2": {
     "name": "Martes",
-    "focus": "Específico: Running y Blindaje Articular",
+    "focus": "Específico: Trail Running - Ritmo Constante",
     "am": [
-      { "name": "Movilidad Rápida", "meta": "10 min", "note": "Liberar articulaciones antes de programar" }
+      { "name": "Movilidad Rápida", "meta": "10 min", "note": "Articulaciones libres y listas." }
     ],
     "pm": [
-      { "name": "Oficina", "meta": "9:00 - 18:00", "note": "Mantener hidratación constante" },
-      { "name": "Rutina Blindaje Inferior", "meta": "Antes de correr", "note": "Plancha Copenhague (30s) + Almejas (20) + Búlgaras (10x3)" },
-      { "name": "Trail Running (Semana 2)", "meta": "9 Kilómetros", "note": "Ritmo constante cómodo (~06:25/km). Usar calza e hidratar bien" }
+      { "name": "Oficina", "meta": "9:00 - 18:00", "note": "Higiene postural activa." },
+      { "name": "Rutina Blindaje Inferior", "meta": "Antes de correr", "note": "Copenhague Plank + Almejas + Búlgaras. Mantener para prevención." },
+      { "name": "Trail Running (Semana 3)", "meta": "10 Kilómetros", "note": "Con el aductor sano, busca un ritmo cómodo y constante (~06:25/km). Si cuesta arrancar, aplica la regla de los 15 minutos." }
     ]
   },
   "3": {
     "name": "Miércoles",
-    "focus": "Corregir rigidez del aductor izquierdo",
+    "focus": "Calistenia de Piernas y Karate",
     "am": [
-      { "name": "Sentadilla Cosaca", "meta": "10 x 3 (total)", "note": "Vital para liberar el aductor izquierdo" },
-      { "name": "Puente de Glúteo", "meta": "15 x 3", "note": "Activar cadena posterior" }
+      { "name": "Sentadilla Cosaca", "meta": "10 x 3", "note": "Mantener el ejercicio como pauta de movilidad preventiva." },
+      { "name": "Puente de Glúteo", "meta": "15 x 3", "note": "Potencia para el motor posterior." }
     ],
     "pm": [
-      { "name": "Oficina", "meta": "9:00 - 18:00", "note": "Evitar cruzar las piernas al sentarse" },
-      { "name": "Clase de Karate", "meta": "20:00 - 21:00", "note": "Potencia y coordinación" }
+      { "name": "Oficina", "meta": "9:00 - 18:00", "note": "Evitar posturas viciosas en la silla." },
+      { "name": "Clase de Karate", "meta": "20:00 - 21:00", "note": "Potencia, desplazamientos y coordinación." }
     ]
   },
   "4": {
